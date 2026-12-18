@@ -1,5 +1,6 @@
 """Save a standalone SVG report using only the standard library."""
 
+from optimal import distances, optimal_actions
 from environment import GridWorldEnvironment as Grid
 
 
@@ -9,8 +10,8 @@ def shade(value):
 
 
 def report(path, agent, history, test):
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 788" width="1080" height="788">',
-             '<rect width="1080" height="788" rx="20" fill="#0a1628"/>']
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 862" width="1080" height="862">',
+             '<rect width="1080" height="862" rx="20" fill="#0a1628"/>']
     mint, white, muted = "#62e9ce", "#f2f7ff", "#adc3da"
 
     def text(x, y, label, size=16, color=white, anchor="middle"):
@@ -19,6 +20,7 @@ def report(path, agent, history, test):
 
     text(36, 43, "GRID WORLD    /    Q-LEARNING", 18, mint, "start")
     text(1044, 43, f"Greedy run   ·   {test[-1].outcome}   /   {len(test)} moves   /   {sum(s.reward for s in test)} points", 18, white, "end")
+    distance = distances()
     visited = {s.state for s in test}
     for panel, title in enumerate(("Greedy policy", "State value", "Action values")):
         left = 36 + panel * 344
@@ -38,6 +40,10 @@ def report(path, agent, history, test):
                 elif panel == 0:
                     best = agent.best_actions(s)
                     text(x, y+6, "↑↓←→"[best[0]] if len(best)==1 else "tie", 21)
+                    valid = optimal_actions(s, distance)
+                    for a in valid:
+                        dr, dc = Grid.MOVES[a]
+                        parts.append(f'<circle cx="{x+dc*25}" cy="{y+dr*25}" r="2.6" fill="#ffcc67"/>')
                     if s == Grid.START:
                         text(x, y+23, "START", 10, mint)
                 elif panel == 1:
@@ -72,4 +78,8 @@ def report(path, agent, history, test):
             parts.append(f'<circle cx="94" cy="{y_pos(series[0])}" r="4" fill="{color}"/>')
     text(94, 756, "Episode 1", 15, muted, "start")
     text(1040, 756, f"Episode {len(scores)}", 15, muted, "end")
+    shortest = distance[Grid.START]
+    verdict = "Shortest route reached" if test[-1].outcome == "goal" and len(test) == shortest else "Shortest route missed"
+    text(36, 808, f"Gold dots mark optimal directions   /   {shortest} moves from start   /   {verdict}", 18, "#ffcc67", "start")
+    text(36, 837, "Arrows show learned choices. A dot on a different edge shows another shortest move or a missed opportunity.", 15, muted, "start")
     path.write_text("\n".join(parts + ["</svg>"]), encoding="utf-8")
