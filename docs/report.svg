@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 788" width="1080" height="788">
+<rect width="1080" height="788" rx="20" fill="#0a1628"/>
+<text x="36" y="43" text-anchor="start" font-family="sans-serif" font-size="18" fill="#62e9ce">GRID WORLD    /    Q-LEARNING</text>
+<text x="1044" y="43" text-anchor="end" font-family="sans-serif" font-size="18" fill="#f2f7ff">Greedy run   ·   goal   /   8 moves   /   93 points</text>
+<text x="36" y="92" text-anchor="start" font-family="sans-serif" font-size="23" fill="#f2f7ff">Greedy policy</text>
+<rect x="39" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="68" y="144" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="103" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="132" y="144" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="167" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="196" y="144" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="231" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="260" y="144" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="295" y="109" width="58" height="58" rx="8" fill="#885814" stroke="#885814" stroke-width="2"/>
+<text x="324" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f2f7ff">Goal</text>
+<rect x="39" y="173" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="68" y="208" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↑</text>
+<rect x="103" y="173" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="132" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="167" y="173" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="196" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="231" y="173" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="260" y="208" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="295" y="173" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="324" y="208" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↑</text>
+<rect x="39" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="68" y="272" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↑</text>
+<rect x="103" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="132" y="272" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↓</text>
+<rect x="167" y="237" width="58" height="58" rx="8" fill="#9d3949" stroke="#9d3949" stroke-width="2"/>
+<text x="196" y="271" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f2f7ff">Trap</text>
+<rect x="231" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="260" y="272" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="295" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="324" y="272" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↑</text>
+<rect x="39" y="301" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="68" y="336" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↑</text>
+<rect x="103" y="301" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="132" y="335" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="167" y="301" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="196" y="336" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↓</text>
+<rect x="231" y="301" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="260" y="335" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="295" y="301" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="324" y="336" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↑</text>
+<rect x="39" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="68" y="400" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<text x="68" y="417" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#62e9ce">START</text>
+<rect x="103" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="132" y="400" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="167" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="196" y="400" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="231" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="260" y="400" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">→</text>
+<rect x="295" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#62e9ce" stroke-width="2"/>
+<text x="324" y="400" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#f2f7ff">↑</text>
+<text x="36" y="452" text-anchor="start" font-family="sans-serif" font-size="15" fill="#adc3da">Outlined cells = greedy run</text>
+<text x="380" y="92" text-anchor="start" font-family="sans-serif" font-size="23" fill="#f2f7ff">State value</text>
+<rect x="383" y="109" width="58" height="58" rx="8" fill="#193e52" stroke="#193e52" stroke-width="2"/>
+<text x="412" y="144" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">23.4</text>
+<rect x="447" y="109" width="58" height="58" rx="8" fill="#164d5c" stroke="#164d5c" stroke-width="2"/>
+<text x="476" y="144" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">46.2</text>
+<rect x="511" y="109" width="58" height="58" rx="8" fill="#126068" stroke="#126068" stroke-width="2"/>
+<text x="540" y="144" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">72.6</text>
+<rect x="575" y="109" width="58" height="58" rx="8" fill="#0e6f73" stroke="#0e6f73" stroke-width="2"/>
+<text x="604" y="144" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">95.6</text>
+<rect x="639" y="109" width="58" height="58" rx="8" fill="#885814" stroke="#885814" stroke-width="2"/>
+<text x="668" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f2f7ff">Goal</text>
+<rect x="383" y="173" width="58" height="58" rx="8" fill="#1b334b" stroke="#1b334b" stroke-width="2"/>
+<text x="412" y="208" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">8.4</text>
+<rect x="447" y="173" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="476" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="511" y="173" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="540" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="575" y="173" width="58" height="58" rx="8" fill="#135a64" stroke="#135a64" stroke-width="2"/>
+<text x="604" y="208" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">64.4</text>
+<rect x="639" y="173" width="58" height="58" rx="8" fill="#0e7274" stroke="#0e7274" stroke-width="2"/>
+<text x="668" y="208" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">100.0</text>
+<rect x="383" y="237" width="58" height="58" rx="8" fill="#1c2e48" stroke="#1c2e48" stroke-width="2"/>
+<text x="412" y="272" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">0.9</text>
+<rect x="447" y="237" width="58" height="58" rx="8" fill="#1d2e48" stroke="#1d2e48" stroke-width="2"/>
+<text x="476" y="272" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">-2.3</text>
+<rect x="511" y="237" width="58" height="58" rx="8" fill="#9d3949" stroke="#9d3949" stroke-width="2"/>
+<text x="540" y="271" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f2f7ff">Trap</text>
+<rect x="575" y="237" width="58" height="58" rx="8" fill="#174859" stroke="#174859" stroke-width="2"/>
+<text x="604" y="272" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">38.5</text>
+<rect x="639" y="237" width="58" height="58" rx="8" fill="#0f6b70" stroke="#0f6b70" stroke-width="2"/>
+<text x="668" y="272" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">89.0</text>
+<rect x="383" y="301" width="58" height="58" rx="8" fill="#1d2e48" stroke="#1d2e48" stroke-width="2"/>
+<text x="412" y="336" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">-2.1</text>
+<rect x="447" y="301" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="476" y="335" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="511" y="301" width="58" height="58" rx="8" fill="#184456" stroke="#184456" stroke-width="2"/>
+<text x="540" y="336" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">31.9</text>
+<rect x="575" y="301" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="604" y="335" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="639" y="301" width="58" height="58" rx="8" fill="#11646b" stroke="#11646b" stroke-width="2"/>
+<text x="668" y="336" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">79.1</text>
+<rect x="383" y="365" width="58" height="58" rx="8" fill="#164b5b" stroke="#164b5b" stroke-width="2"/>
+<text x="412" y="400" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">42.6</text>
+<rect x="447" y="365" width="58" height="58" rx="8" fill="#154f5d" stroke="#154f5d" stroke-width="2"/>
+<text x="476" y="400" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">48.5</text>
+<rect x="511" y="365" width="58" height="58" rx="8" fill="#145360" stroke="#145360" stroke-width="2"/>
+<text x="540" y="400" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">55.0</text>
+<rect x="575" y="365" width="58" height="58" rx="8" fill="#135863" stroke="#135863" stroke-width="2"/>
+<text x="604" y="400" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">62.2</text>
+<rect x="639" y="365" width="58" height="58" rx="8" fill="#125e67" stroke="#125e67" stroke-width="2"/>
+<text x="668" y="400" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f2f7ff">70.2</text>
+<text x="380" y="452" text-anchor="start" font-family="sans-serif" font-size="15" fill="#adc3da">Best estimated return per cell</text>
+<text x="724" y="92" text-anchor="start" font-family="sans-serif" font-size="23" fill="#f2f7ff">Action values</text>
+<rect x="727" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="756" y="124" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-1</text>
+<text x="756" y="160" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-1</text>
+<text x="742" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-1</text>
+<text x="770" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">23</text>
+<rect x="791" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="820" y="124" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">4</text>
+<text x="820" y="160" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="806" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-1</text>
+<text x="834" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">46</text>
+<rect x="855" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="884" y="124" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="884" y="160" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">11</text>
+<text x="870" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="898" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">73</text>
+<rect x="919" y="109" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="948" y="124" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">18</text>
+<text x="948" y="160" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="934" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="962" y="142" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">96</text>
+<rect x="983" y="109" width="58" height="58" rx="8" fill="#885814" stroke="#885814" stroke-width="2"/>
+<text x="1012" y="143" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f2f7ff">Goal</text>
+<rect x="727" y="173" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="756" y="188" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">8</text>
+<text x="756" y="224" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<text x="742" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<text x="770" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<rect x="791" y="173" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="820" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="855" y="173" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="884" y="207" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="919" y="173" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="948" y="188" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="948" y="224" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="934" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="962" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">64</text>
+<rect x="983" y="173" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="1012" y="188" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">100</text>
+<text x="1012" y="224" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">72</text>
+<text x="998" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">26</text>
+<text x="1026" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">79</text>
+<rect x="727" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="756" y="252" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">1</text>
+<text x="756" y="288" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<text x="742" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<text x="770" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<rect x="791" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="820" y="252" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<text x="820" y="288" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">-2</text>
+<text x="806" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<text x="834" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-49</text>
+<rect x="855" y="237" width="58" height="58" rx="8" fill="#9d3949" stroke="#9d3949" stroke-width="2"/>
+<text x="884" y="271" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#f2f7ff">Trap</text>
+<rect x="919" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="948" y="252" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="948" y="288" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">0</text>
+<text x="934" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-20</text>
+<text x="962" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">38</text>
+<rect x="983" y="237" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="1012" y="252" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">89</text>
+<text x="1012" y="288" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">50</text>
+<text x="998" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">7</text>
+<text x="1026" y="270" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">53</text>
+<rect x="727" y="301" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="756" y="316" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">-2</text>
+<text x="756" y="352" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-3</text>
+<text x="742" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-3</text>
+<text x="770" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-3</text>
+<rect x="791" y="301" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="820" y="335" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="855" y="301" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="884" y="316" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-36</text>
+<text x="884" y="352" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">32</text>
+<text x="870" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<text x="898" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-2</text>
+<rect x="919" y="301" width="58" height="58" rx="8" fill="#364155" stroke="#364155" stroke-width="2"/>
+<text x="948" y="335" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#adc3da">Wall</text>
+<rect x="983" y="301" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="1012" y="316" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">79</text>
+<text x="1012" y="352" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">47</text>
+<text x="998" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">53</text>
+<text x="1026" y="334" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">51</text>
+<rect x="727" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="756" y="380" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">-3</text>
+<text x="756" y="416" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">17</text>
+<text x="742" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">16</text>
+<text x="770" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">43</text>
+<rect x="791" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="820" y="380" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">33</text>
+<text x="820" y="416" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">24</text>
+<text x="806" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">29</text>
+<text x="834" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">48</text>
+<rect x="855" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="884" y="380" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">9</text>
+<text x="884" y="416" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">31</text>
+<text x="870" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">28</text>
+<text x="898" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">55</text>
+<rect x="919" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="948" y="380" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">36</text>
+<text x="948" y="416" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">37</text>
+<text x="934" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">31</text>
+<text x="962" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">62</text>
+<rect x="983" y="365" width="58" height="58" rx="8" fill="#192d47" stroke="#192d47" stroke-width="2"/>
+<text x="1012" y="380" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#62e9ce">70</text>
+<text x="1012" y="416" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">49</text>
+<text x="998" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">48</text>
+<text x="1026" y="398" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#f2f7ff">45</text>
+<text x="724" y="452" text-anchor="start" font-family="sans-serif" font-size="15" fill="#adc3da">Up / down / left / right, rounded</text>
+<text x="36" y="510" text-anchor="start" font-family="sans-serif" font-size="23" fill="#f2f7ff">Episode reward</text>
+<text x="1044" y="510" text-anchor="end" font-family="sans-serif" font-size="16" fill="#62e9ce">Blue: raw     /     Mint: trailing mean (up to 20)</text>
+<text x="83" y="541.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#adc3da">100</text>
+<path d="M94 536.0 H1040" stroke="#314560"/>
+<text x="83" y="623.5892857142857" text-anchor="end" font-family="sans-serif" font-size="14" fill="#adc3da">0</text>
+<path d="M94 618.5892857142857 H1040" stroke="#314560"/>
+<text x="83" y="726.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#adc3da">-124</text>
+<path d="M94 721.0 H1040" stroke="#314560"/>
+<polyline points="94.00,721.00 95.90,709.44 97.79,576.47 99.69,559.95 101.58,582.25 103.48,711.09 105.37,592.16 107.27,705.31 109.17,590.51 111.06,559.95 112.96,563.25 114.85,547.56 116.75,555.82 118.65,716.87 120.54,559.95 122.44,545.91 124.33,562.43 126.23,542.61 128.12,567.38 130.02,546.74 131.92,559.12 133.81,541.78 135.71,544.26 137.60,541.78 139.50,546.74 141.39,544.26 143.29,541.78 145.19,541.78 147.08,543.43 148.98,544.26 150.87,543.43 152.77,547.56 154.67,541.78 156.56,545.08 158.46,541.78 160.35,543.43 162.25,542.61 164.14,543.43 166.04,544.26 167.94,548.39 169.83,541.78 171.73,544.26 173.62,544.26 175.52,542.61 177.41,545.91 179.31,543.43 181.21,541.78 183.10,541.78 185.00,541.78 186.89,545.08 188.79,541.78 190.69,541.78 192.58,545.08 194.48,541.78 196.37,546.74 198.27,706.96 200.16,541.78 202.06,541.78 203.96,542.61 205.85,545.08 207.75,541.78 209.64,542.61 211.54,541.78 213.43,541.78 215.33,541.78 217.23,548.39 219.12,541.78 221.02,542.61 222.91,543.43 224.81,544.26 226.71,545.08 228.60,542.61 230.50,542.61 232.39,541.78 234.29,541.78 236.18,541.78 238.08,542.61 239.98,544.26 241.87,542.61 243.77,541.78 245.66,541.78 247.56,545.08 249.45,541.78 251.35,541.78 253.25,542.61 255.14,541.78 257.04,541.78 258.93,541.78 260.83,544.26 262.73,545.08 264.62,545.91 266.52,541.78 268.41,541.78 270.31,543.43 272.20,543.43 274.10,541.78 276.00,543.43 277.89,542.61 279.79,543.43 281.68,545.08 283.58,542.61 285.47,541.78 287.37,543.43 289.27,542.61 291.16,545.08 293.06,542.61 294.95,544.26 296.85,541.78 298.75,545.91 300.64,541.78 302.54,541.78 304.43,541.78 306.33,541.78 308.22,542.61 310.12,541.78 312.02,542.61 313.91,542.61 315.81,541.78 317.70,542.61 319.60,541.78 321.49,544.26 323.39,542.61 325.29,543.43 327.18,542.61 329.08,541.78 330.97,541.78 332.87,541.78 334.77,541.78 336.66,541.78 338.56,544.26 340.45,541.78 342.35,541.78 344.24,542.61 346.14,541.78 348.04,541.78 349.93,541.78 351.83,541.78 353.72,542.61 355.62,541.78 357.52,541.78 359.41,544.26 361.31,541.78 363.20,542.61 365.10,543.43 366.99,541.78 368.89,541.78 370.79,541.78 372.68,541.78 374.58,542.61 376.47,543.43 378.37,541.78 380.26,543.43 382.16,541.78 384.06,543.43 385.95,544.26 387.85,541.78 389.74,541.78 391.64,541.78 393.54,541.78 395.43,541.78 397.33,541.78 399.22,541.78 401.12,541.78 403.01,541.78 404.91,541.78 406.81,541.78 408.70,541.78 410.60,544.26 412.49,541.78 414.39,541.78 416.28,541.78 418.18,541.78 420.08,541.78 421.97,541.78 423.87,543.43 425.76,541.78 427.66,541.78 429.56,541.78 431.45,541.78 433.35,541.78 435.24,541.78 437.14,543.43 439.03,541.78 440.93,541.78 442.83,541.78 444.72,541.78 446.62,541.78 448.51,541.78 450.41,541.78 452.30,543.43 454.20,541.78 456.10,541.78 457.99,541.78 459.89,543.43 461.78,541.78 463.68,541.78 465.58,543.43 467.47,541.78 469.37,541.78 471.26,542.61 473.16,541.78 475.05,543.43 476.95,541.78 478.85,541.78 480.74,541.78 482.64,545.91 484.53,542.61 486.43,541.78 488.32,541.78 490.22,541.78 492.12,541.78 494.01,543.43 495.91,541.78 497.80,541.78 499.70,541.78 501.60,541.78 503.49,541.78 505.39,543.43 507.28,541.78 509.18,541.78 511.07,541.78 512.97,541.78 514.87,541.78 516.76,541.78 518.66,542.61 520.55,541.78 522.45,541.78 524.34,541.78 526.24,541.78 528.14,545.08 530.03,541.78 531.93,541.78 533.82,541.78 535.72,541.78 537.62,541.78 539.51,545.08 541.41,541.78 543.30,541.78 545.20,541.78 547.09,541.78 548.99,541.78 550.89,541.78 552.78,541.78 554.68,541.78 556.57,543.43 558.47,541.78 560.36,541.78 562.26,541.78 564.16,541.78 566.05,541.78 567.95,542.61 569.84,541.78 571.74,542.61 573.64,541.78 575.53,542.61 577.43,541.78 579.32,541.78 581.22,541.78 583.11,541.78 585.01,541.78 586.91,541.78 588.80,541.78 590.70,541.78 592.59,541.78 594.49,541.78 596.38,542.61 598.28,541.78 600.18,541.78 602.07,541.78 603.97,541.78 605.86,541.78 607.76,541.78 609.66,541.78 611.55,542.61 613.45,541.78 615.34,541.78 617.24,541.78 619.13,541.78 621.03,541.78 622.93,541.78 624.82,541.78 626.72,541.78 628.61,541.78 630.51,541.78 632.40,541.78 634.30,543.43 636.20,541.78 638.09,541.78 639.99,541.78 641.88,541.78 643.78,541.78 645.68,541.78 647.57,541.78 649.47,541.78 651.36,541.78 653.26,541.78 655.15,541.78 657.05,541.78 658.95,541.78 660.84,541.78 662.74,541.78 664.63,541.78 666.53,541.78 668.42,541.78 670.32,541.78 672.22,541.78 674.11,541.78 676.01,541.78 677.90,541.78 679.80,541.78 681.70,541.78 683.59,541.78 685.49,541.78 687.38,541.78 689.28,541.78 691.17,541.78 693.07,542.61 694.97,541.78 696.86,543.43 698.76,541.78 700.65,541.78 702.55,541.78 704.44,541.78 706.34,541.78 708.24,541.78 710.13,541.78 712.03,541.78 713.92,541.78 715.82,541.78 717.72,541.78 719.61,541.78 721.51,541.78 723.40,541.78 725.30,541.78 727.19,541.78 729.09,541.78 730.99,541.78 732.88,541.78 734.78,541.78 736.67,541.78 738.57,541.78 740.46,541.78 742.36,541.78 744.26,541.78 746.15,541.78 748.05,541.78 749.94,541.78 751.84,541.78 753.74,541.78 755.63,541.78 757.53,541.78 759.42,541.78 761.32,541.78 763.21,541.78 765.11,541.78 767.01,543.43 768.90,541.78 770.80,541.78 772.69,541.78 774.59,541.78 776.48,541.78 778.38,541.78 780.28,542.61 782.17,541.78 784.07,541.78 785.96,541.78 787.86,541.78 789.76,541.78 791.65,542.61 793.55,543.43 795.44,541.78 797.34,541.78 799.23,541.78 801.13,541.78 803.03,541.78 804.92,541.78 806.82,541.78 808.71,541.78 810.61,541.78 812.51,541.78 814.40,541.78 816.30,541.78 818.19,541.78 820.09,541.78 821.98,541.78 823.88,541.78 825.78,541.78 827.67,541.78 829.57,541.78 831.46,541.78 833.36,541.78 835.25,541.78 837.15,541.78 839.05,541.78 840.94,541.78 842.84,541.78 844.73,541.78 846.63,541.78 848.53,541.78 850.42,541.78 852.32,541.78 854.21,541.78 856.11,541.78 858.00,541.78 859.90,541.78 861.80,541.78 863.69,541.78 865.59,541.78 867.48,543.43 869.38,541.78 871.27,541.78 873.17,541.78 875.07,542.61 876.96,541.78 878.86,541.78 880.75,541.78 882.65,541.78 884.55,542.61 886.44,541.78 888.34,541.78 890.23,541.78 892.13,541.78 894.02,541.78 895.92,541.78 897.82,541.78 899.71,541.78 901.61,541.78 903.50,541.78 905.40,541.78 907.29,541.78 909.19,541.78 911.09,541.78 912.98,541.78 914.88,541.78 916.77,541.78 918.67,541.78 920.57,541.78 922.46,541.78 924.36,541.78 926.25,541.78 928.15,541.78 930.04,542.61 931.94,541.78 933.84,541.78 935.73,541.78 937.63,541.78 939.52,541.78 941.42,541.78 943.31,541.78 945.21,541.78 947.11,541.78 949.00,541.78 950.90,541.78 952.79,541.78 954.69,541.78 956.59,541.78 958.48,541.78 960.38,541.78 962.27,541.78 964.17,541.78 966.06,541.78 967.96,541.78 969.86,541.78 971.75,541.78 973.65,541.78 975.54,541.78 977.44,541.78 979.33,541.78 981.23,541.78 983.13,541.78 985.02,541.78 986.92,541.78 988.81,541.78 990.71,541.78 992.61,541.78 994.50,541.78 996.40,541.78 998.29,541.78 1000.19,541.78 1002.08,541.78 1003.98,541.78 1005.88,541.78 1007.77,541.78 1009.67,541.78 1011.56,541.78 1013.46,541.78 1015.35,541.78 1017.25,541.78 1019.15,541.78 1021.04,541.78 1022.94,541.78 1024.83,541.78 1026.73,541.78 1028.63,541.78 1030.52,541.78 1032.42,541.78 1034.31,541.78 1036.21,541.78 1038.10,541.78 1040.00,541.78" stroke="#5983ae" stroke-width="1.5" fill="none"/>
+<polyline points="94.00,721.00 95.90,715.22 97.79,668.97 99.69,641.71 101.58,629.82 103.48,643.37 105.37,636.05 107.27,644.71 109.17,638.69 111.06,630.81 112.96,624.67 114.85,618.25 116.75,613.44 118.65,620.83 120.54,616.77 122.44,612.34 124.33,609.41 126.23,605.70 128.12,603.68 130.02,600.83 131.92,592.74 133.81,584.36 135.71,582.75 137.60,581.84 139.50,580.06 141.39,571.72 143.29,569.20 145.19,561.02 147.08,558.67 148.98,557.89 150.87,556.90 152.77,556.90 154.67,556.19 156.56,547.60 158.46,546.70 160.35,546.57 162.25,545.58 164.14,545.62 166.04,544.47 167.94,544.55 169.83,543.68 171.73,543.80 173.62,543.80 175.52,543.85 177.41,543.80 179.31,543.76 181.21,543.76 183.10,543.76 185.00,543.68 186.89,543.72 188.79,543.64 190.69,543.35 192.58,543.52 194.48,543.35 196.37,543.60 198.27,551.77 200.16,551.73 202.06,551.65 203.96,551.57 205.85,551.40 207.75,551.40 209.64,551.32 211.54,551.20 213.43,551.16 215.33,550.95 217.23,551.20 219.12,551.20 221.02,551.24 222.91,551.32 224.81,551.28 226.71,551.44 228.60,551.49 230.50,551.36 232.39,551.36 234.29,551.11 236.18,542.85 238.08,542.90 239.98,543.02 241.87,543.02 243.77,542.85 245.66,542.85 247.56,542.98 249.45,542.98 251.35,542.98 253.25,543.02 255.14,542.69 257.04,542.69 258.93,542.65 260.83,542.69 262.73,542.73 264.62,542.77 266.52,542.73 268.41,542.69 270.31,542.77 272.20,542.85 274.10,542.85 276.00,542.90 277.89,542.81 279.79,542.85 281.68,543.02 283.58,543.06 285.47,542.90 287.37,542.98 289.27,543.02 291.16,543.14 293.06,543.19 294.95,543.31 296.85,543.31 298.75,543.39 300.64,543.23 302.54,543.02 304.43,543.02 306.33,543.02 308.22,542.98 310.12,542.90 312.02,542.94 313.91,542.90 315.81,542.85 317.70,542.81 319.60,542.65 321.49,542.73 323.39,542.77 325.29,542.77 327.18,542.77 329.08,542.61 330.97,542.57 332.87,542.44 334.77,542.44 336.66,542.24 338.56,542.36 340.45,542.36 342.35,542.36 344.24,542.40 346.14,542.36 348.04,542.36 349.93,542.32 351.83,542.28 353.72,542.32 355.62,542.28 357.52,542.28 359.41,542.28 361.31,542.24 363.20,542.19 365.10,542.24 366.99,542.24 368.89,542.24 370.79,542.24 372.68,542.24 374.58,542.28 376.47,542.24 378.37,542.24 380.26,542.32 382.16,542.28 384.06,542.36 385.95,542.48 387.85,542.48 389.74,542.48 391.64,542.44 393.54,542.44 395.43,542.44 397.33,542.32 399.22,542.32 401.12,542.28 403.01,542.19 404.91,542.19 406.81,542.19 408.70,542.19 410.60,542.32 412.49,542.28 414.39,542.19 416.28,542.19 418.18,542.11 420.08,542.11 421.97,542.03 423.87,541.99 425.76,541.99 427.66,541.99 429.56,541.99 431.45,541.99 433.35,541.99 435.24,541.99 437.14,542.07 439.03,542.07 440.93,542.07 442.83,542.07 444.72,542.07 446.62,542.07 448.51,541.95 450.41,541.95 452.30,542.03 454.20,542.03 456.10,542.03 457.99,542.03 459.89,542.11 461.78,542.03 463.68,542.03 465.58,542.11 467.47,542.11 469.37,542.11 471.26,542.15 473.16,542.15 475.05,542.15 476.95,542.15 478.85,542.15 480.74,542.15 482.64,542.36 484.53,542.40 486.43,542.40 488.32,542.40 490.22,542.32 492.12,542.32 494.01,542.40 495.91,542.40 497.80,542.32 499.70,542.32 501.60,542.32 503.49,542.24 505.39,542.32 507.28,542.32 509.18,542.28 511.07,542.28 512.97,542.19 514.87,542.19 516.76,542.19 518.66,542.24 520.55,542.03 522.45,541.99 524.34,541.99 526.24,541.99 528.14,542.15 530.03,542.15 531.93,542.07 533.82,542.07 535.72,542.07 537.62,542.07 539.51,542.24 541.41,542.24 543.30,542.15 545.20,542.15 547.09,542.15 548.99,542.15 550.89,542.15 552.78,542.15 554.68,542.15 556.57,542.19 558.47,542.19 560.36,542.19 562.26,542.19 564.16,542.19 566.05,542.03 567.95,542.07 569.84,542.07 571.74,542.11 573.64,542.11 575.53,542.15 577.43,541.99 579.32,541.99 581.22,541.99 583.11,541.99 585.01,541.99 586.91,541.99 588.80,541.99 590.70,541.99 592.59,541.99 594.49,541.91 596.38,541.95 598.28,541.95 600.18,541.95 602.07,541.95 603.97,541.95 605.86,541.91 607.76,541.91 609.66,541.86 611.55,541.91 613.45,541.86 615.34,541.86 617.24,541.86 619.13,541.86 621.03,541.86 622.93,541.86 624.82,541.86 626.72,541.86 628.61,541.86 630.51,541.86 632.40,541.86 634.30,541.91 636.20,541.91 638.09,541.91 639.99,541.91 641.88,541.91 643.78,541.91 645.68,541.91 647.57,541.91 649.47,541.86 651.36,541.86 653.26,541.86 655.15,541.86 657.05,541.86 658.95,541.86 660.84,541.86 662.74,541.86 664.63,541.86 666.53,541.86 668.42,541.86 670.32,541.86 672.22,541.78 674.11,541.78 676.01,541.78 677.90,541.78 679.80,541.78 681.70,541.78 683.59,541.78 685.49,541.78 687.38,541.78 689.28,541.78 691.17,541.78 693.07,541.82 694.97,541.82 696.86,541.91 698.76,541.91 700.65,541.91 702.55,541.91 704.44,541.91 706.34,541.91 708.24,541.91 710.13,541.91 712.03,541.91 713.92,541.91 715.82,541.91 717.72,541.91 719.61,541.91 721.51,541.91 723.40,541.91 725.30,541.91 727.19,541.91 729.09,541.91 730.99,541.86 732.88,541.86 734.78,541.78 736.67,541.78 738.57,541.78 740.46,541.78 742.36,541.78 744.26,541.78 746.15,541.78 748.05,541.78 749.94,541.78 751.84,541.78 753.74,541.78 755.63,541.78 757.53,541.78 759.42,541.78 761.32,541.78 763.21,541.78 765.11,541.78 767.01,541.86 768.90,541.86 770.80,541.86 772.69,541.86 774.59,541.86 776.48,541.86 778.38,541.86 780.28,541.91 782.17,541.91 784.07,541.91 785.96,541.91 787.86,541.91 789.76,541.91 791.65,541.95 793.55,542.03 795.44,542.03 797.34,542.03 799.23,542.03 801.13,542.03 803.03,542.03 804.92,541.95 806.82,541.95 808.71,541.95 810.61,541.95 812.51,541.95 814.40,541.95 816.30,541.95 818.19,541.91 820.09,541.91 821.98,541.91 823.88,541.91 825.78,541.91 827.67,541.91 829.57,541.86 831.46,541.78 833.36,541.78 835.25,541.78 837.15,541.78 839.05,541.78 840.94,541.78 842.84,541.78 844.73,541.78 846.63,541.78 848.53,541.78 850.42,541.78 852.32,541.78 854.21,541.78 856.11,541.78 858.00,541.78 859.90,541.78 861.80,541.78 863.69,541.78 865.59,541.78 867.48,541.86 869.38,541.86 871.27,541.86 873.17,541.86 875.07,541.91 876.96,541.91 878.86,541.91 880.75,541.91 882.65,541.91 884.55,541.95 886.44,541.95 888.34,541.95 890.23,541.95 892.13,541.95 894.02,541.95 895.92,541.95 897.82,541.95 899.71,541.95 901.61,541.95 903.50,541.95 905.40,541.86 907.29,541.86 909.19,541.86 911.09,541.86 912.98,541.82 914.88,541.82 916.77,541.82 918.67,541.82 920.57,541.82 922.46,541.78 924.36,541.78 926.25,541.78 928.15,541.78 930.04,541.82 931.94,541.82 933.84,541.82 935.73,541.82 937.63,541.82 939.52,541.82 941.42,541.82 943.31,541.82 945.21,541.82 947.11,541.82 949.00,541.82 950.90,541.82 952.79,541.82 954.69,541.82 956.59,541.82 958.48,541.82 960.38,541.82 962.27,541.82 964.17,541.82 966.06,541.82 967.96,541.78 969.86,541.78 971.75,541.78 973.65,541.78 975.54,541.78 977.44,541.78 979.33,541.78 981.23,541.78 983.13,541.78 985.02,541.78 986.92,541.78 988.81,541.78 990.71,541.78 992.61,541.78 994.50,541.78 996.40,541.78 998.29,541.78 1000.19,541.78 1002.08,541.78 1003.98,541.78 1005.88,541.78 1007.77,541.78 1009.67,541.78 1011.56,541.78 1013.46,541.78 1015.35,541.78 1017.25,541.78 1019.15,541.78 1021.04,541.78 1022.94,541.78 1024.83,541.78 1026.73,541.78 1028.63,541.78 1030.52,541.78 1032.42,541.78 1034.31,541.78 1036.21,541.78 1038.10,541.78 1040.00,541.78" stroke="#62e9ce" stroke-width="3" fill="none"/>
+<text x="94" y="756" text-anchor="start" font-family="sans-serif" font-size="15" fill="#adc3da">Episode 1</text>
+<text x="1040" y="756" text-anchor="end" font-family="sans-serif" font-size="15" fill="#adc3da">Episode 500</text>
+</svg>

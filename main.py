@@ -5,6 +5,7 @@ import csv
 from pathlib import Path
 
 from agents import QLearningAgent
+from visualization import report
 from training import summary, train, walk
 
 
@@ -35,6 +36,7 @@ def main():
         for state, values in agent.q.items():
             writer.writerow([*state, *values])
     test = list(walk(agent, limit=args.limit))
+    report(args.out / "report.svg", agent, history, test)
     score, length, outcome = summary(test)
     recent = history[-50:]
     print(f"Last {len(recent)} training episodes: {sum(r[2] for r in recent)/len(recent):.2f} mean reward")
